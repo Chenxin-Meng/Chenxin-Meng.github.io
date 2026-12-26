@@ -37,11 +37,8 @@ Seminar Participation
 <div style="font-size:0.78rem;color:#888;font-weight:600;letter-spacing:1px;text-transform:uppercase;">Fall 2026 / 2026年秋季</div>
 <div style="font-size:1.05rem;color:#2c3e50;font-weight:600;margin:2px 0;">Algebraic Number Theory Seminar / 代数数论讨论班</div>
 <a href="/files/ant-outline.pdf" target="_blank" style="font-size:0.82rem;color:#2c3e50;text-decoration:none;border-bottom:1px solid #c0c0c0;padding-bottom:1px;transition:border-color 0.2s;">📄 Outline (PDF)</a>
-<div style="margin-top:7px;font-size:0.82rem;color:#2c3e50;">📝 Exercises / 习题：
-<a href="/files/2026ANT_Exercise_1.pdf" target="_blank" style="color:#2c3e50;text-decoration:none;border-bottom:1px solid #c0c0c0;padding-bottom:1px;">1</a> ·
-<a href="/files/2026ANT_Exercise_2.pdf" target="_blank" style="color:#2c3e50;text-decoration:none;border-bottom:1px solid #c0c0c0;padding-bottom:1px;">2</a> ·
-<a href="/files/2026ANT_Exercise_3.pdf" target="_blank" style="color:#2c3e50;text-decoration:none;border-bottom:1px solid #c0c0c0;padding-bottom:1px;">3</a> ·
-<a href="/files/2026ANT_Exercise_4.pdf" target="_blank" style="color:#2c3e50;text-decoration:none;border-bottom:1px solid #c0c0c0;padding-bottom:1px;">4</a>
+<div style="margin-top:7px;font-size:0.82rem;color:#2c3e50;">
+<a href="/ant-exercises/" style="color:#2c3e50;text-decoration:none;border-bottom:1px solid #c0c0c0;padding-bottom:1px;">📝 Exercises / 习题</a>
 </div>
 </div>
 
