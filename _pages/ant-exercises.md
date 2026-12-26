@@ -5,7 +5,9 @@ author_profile: true
 ---
 
 Algebraic Number Theory Seminar · Fall 2026  
-代数数论讨论班 · 2026 年秋季 · For Neukirch
+代数数论讨论班 · 2026 年秋季
+
+Reference / 参考教材：Jürgen Neukirch, *Algebraic Number Theory*
 
 ## Exercises / 习题汇总
 
