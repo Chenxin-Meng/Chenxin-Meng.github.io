@@ -36,8 +36,8 @@ Seminar Participation
 <div style="position:absolute;left:-23px;top:5px;width:6px;height:6px;border-radius:50%;background:#fff;border:2px solid #494e52;"></div>
 <div style="font-size:0.78rem;color:#888;font-weight:600;letter-spacing:1px;text-transform:uppercase;">Fall 2026 / 2026年秋季</div>
 <div style="font-size:1.05rem;color:#2c3e50;font-weight:600;margin:2px 0;">Algebraic Number Theory Seminar / 代数数论讨论班</div>
-<a href="/files/ant-outline.pdf" target="_blank" style="font-size:0.82rem;color:#2c3e50;text-decoration:none;border-bottom:1px solid #c0c0c0;padding-bottom:1px;transition:border-color 0.2s;">📄 Outline (PDF)</a>
 <div style="margin-top:5px;font-size:0.82rem;color:#2c3e50;">Reference / 参考教材：Jürgen Neukirch, <em>Algebraic Number Theory</em></div>
+<a href="/files/ant-outline.pdf" target="_blank" style="font-size:0.82rem;color:#2c3e50;text-decoration:none;border-bottom:1px solid #c0c0c0;padding-bottom:1px;transition:border-color 0.2s;">📄 Outline (PDF)</a>
 <div style="margin-top:7px;font-size:0.82rem;color:#2c3e50;">
 <a href="/ant-exercises/" style="color:#2c3e50;text-decoration:none;border-bottom:1px solid #c0c0c0;padding-bottom:1px;">📝 Exercises / 习题</a>
 </div>
