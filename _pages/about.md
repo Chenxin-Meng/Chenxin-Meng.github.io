@@ -63,6 +63,9 @@ Seminar Participation
 <div style="font-size:0.78rem;color:#888;font-weight:600;letter-spacing:1px;text-transform:uppercase;">Spring 2026 / 2026年春季</div>
 <div style="font-size:1.05rem;color:#2c3e50;font-weight:600;margin:2px 0;">Algebra Seminar / 代数学讨论班</div>
 <a href="/files/algebra-outline.pdf" target="_blank" style="font-size:0.82rem;color:#2c3e50;text-decoration:none;border-bottom:1px solid #c0c0c0;padding-bottom:1px;transition:border-color 0.2s;">📄 Outline (PDF)</a>
+<div style="margin-top:7px;font-size:0.82rem;color:#2c3e50;">
+<a href="/files/algebra-seminar-lecture-notes.pdf" target="_blank" style="color:#2c3e50;text-decoration:none;border-bottom:1px solid #c0c0c0;padding-bottom:1px;">📝 Lecture Notes (PDF)</a>
+</div>
 </div>
 
 </div>
